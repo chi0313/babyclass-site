@@ -1,4 +1,4 @@
-/* Baby Class: the app's picture-book look. Cream paper, terracotta, warm ink, soft white cards. */
+/* Learn with Lulu: the app's picture-book look. Cream paper, terracotta, warm ink, soft white cards. */
 :root{--cream:#FBF7EE;--paper:#F8F2E6;--ink:#423C35;--soft:#5A474C;--deep:#9A4B37;--tint:#F1DCCB;--green:#4F6B3A;color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
